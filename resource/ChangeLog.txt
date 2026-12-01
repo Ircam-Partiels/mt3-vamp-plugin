@@ -1,0 +1,6 @@
+- Version 1.0.0: First release of the MT3 plugin
+  - Multi-instrument note transcription with the MT3 model (F16)
+  - Notes with their pitch in Hz, labelled with the name of the note and of the instrument, with the MIDI note and the General MIDI program as extra outputs (with the names of the notes and of the instruments)
+  - Notes split into monophonic voices (the number of voices is controlled by the host)
+  - Drum hits labelled with the name of their General MIDI percussion key on a dedicated output
+  - Analysis of the audio stream by segments of 2.048 seconds with exactly the same result as the analysis of the whole stream

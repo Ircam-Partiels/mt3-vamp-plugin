@@ -1,0 +1,8 @@
+The MT3 plugin is an implementation of the MT3 multi-instrument music transcription model developed by Magenta (Google) as a Vamp plugin. It generates the notes with their pitch (in Hz), their duration, their MIDI note and their instrument (General MIDI program), split into monophonic voices (when two notes overlap, the lower note is in a lower voice), and the drum hits with their General MIDI percussion key. The audio stream is analyzed by segments of 2.048 seconds with exactly the same result as the analysis of the whole stream.
+
+- MT3 Vamp plug-in by Pierre Guillot at Ircam (https://www.ircam.fr/)
+- MT3 model by Josh Gardner, Ian Simon, Ethan Manilow, Curtis Hawthorne and Jesse Engel, Magenta (https://github.com/magenta/mt3)
+- Implementation of MT3 with ggml by CrispASR (https://github.com/CrispStrobe/CrispASR)
+- Vamp by the Centre for Digital Music, Queen Mary, University of London (www.vamp-plugins.org)
+
+The MT3 Vamp plug-in is distributed under the MIT License. The MT3 model is distributed under the Apache License 2.0, CrispASR and ggml are distributed under the MIT License. The third-party notices and licenses are in the Resources/licenses folder of the plugin bundle.
