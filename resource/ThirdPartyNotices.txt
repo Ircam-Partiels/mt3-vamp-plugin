@@ -1,0 +1,43 @@
+MT3 Vamp Plugin - Third-party notices
+=====================================
+
+The MT3 Vamp Plugin is distributed under the MIT License (see
+MT3-Vamp-Plugin.txt). It includes the following third-party software and
+models, which remain under their own licenses. The full texts of the licenses
+are in this folder.
+
+Software
+--------
+
+- CrispASR (https://github.com/CrispStrobe/CrispASR)
+  The implementation of MT3 (src/mt3.cpp) and the loader of the GGUF models
+  (src/core) of CrispASR are included.
+  Copyright (c) 2023-2026 The ggml authors
+  License: MIT License (CrispASR.txt)
+
+- ggml (https://github.com/CrispStrobe/ggml), included in CrispASR
+  Copyright (c) 2023-2026 The ggml authors
+  License: MIT License (ggml.txt)
+
+- Vamp Plugin SDK (https://github.com/vamp-plugins/vamp-plugin-sdk)
+  Copyright (c) 2005-2006 Chris Cannam
+  Copyright (c) 2006-2024 Queen Mary, University of London
+  License: MIT-style license (vamp-plugin-sdk.txt)
+  The Vamp Plugin SDK contains KissFFT, Copyright (c) 2003-2010 Mark Borgerding,
+  BSD 3-Clause license (vamp-plugin-sdk.txt)
+
+- Ircam Vamp Extension (https://github.com/Ircam-Partiels/ircam-vamp-extension)
+  Copyright (c) 2024 Pierre Guillot, IRCAM
+  License: MIT License (ircam-vamp-extension.txt)
+
+Models
+------
+
+The model embedded in the Resources/models folder of the plugin bundle is the
+multi-instrument checkpoint of MT3 developed by Magenta
+(https://github.com/magenta/mt3), converted to the GGUF format by the CrispASR
+project (https://huggingface.co/cstr/mt3-GGUF). The code and the weights of
+MT3 are distributed under the Apache License 2.0 (MT3.txt).
+
+- mt3-f16.gguf
+  https://huggingface.co/cstr/mt3-GGUF
